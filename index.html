@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-name" href="#top">Your Name</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="cv.pdf" target="_blank">CV</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ── Hero / About ── -->
+    <section id="top" class="hero">
+      <div class="hero-inner">
+        <img class="avatar" src="avatar.jpg" alt="Photo of Your Name" />
+        <div class="hero-text">
+          <h1>Your Name</h1>
+          <p class="tagline">PhD Student · Department of Computer Science · Your University</p>
+          <p class="bio">
+            I am a PhD student advised by
+            <a href="#">Prof. Advisor Name</a> at Your University.
+            My research focuses on <strong>[your research area]</strong>,
+            with a particular interest in [specific topics you care about].
+          </p>
+          <p class="bio">
+            Before my PhD, I studied [undergraduate major] at [undergraduate institution].
+          </p>
+          <div class="social-links">
+            <a href="mailto:you@university.edu">Email</a>
+            <a href="https://scholar.google.com" target="_blank">Google Scholar</a>
+            <a href="https://github.com/mx-xn" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+            <a href="https://twitter.com/yourhandle" target="_blank">Twitter / X</a>
+            <a href="cv.pdf" target="_blank">CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── News ── -->
+    <section id="news" class="section">
+      <h2>News</h2>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">Apr 2026</span>
+          <span class="news-body">Paper accepted at [Conference Name].</span>
+        </li>
+        <li>
+          <span class="news-date">Jan 2026</span>
+          <span class="news-body">Started internship at [Company Name].</span>
+        </li>
+        <li>
+          <span class="news-date">Sep 2025</span>
+          <span class="news-body">Began PhD program at [Your University].</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ── Research ── -->
+    <section id="research" class="section">
+      <h2>Research</h2>
+      <p class="section-intro">
+        My work broadly sits at the intersection of [Area A] and [Area B].
+        I am particularly excited about questions like:
+      </p>
+      <ul class="research-questions">
+        <li>How can we [research question 1]?</li>
+        <li>What are the implications of [research question 2]?</li>
+        <li>Can [research question 3] be addressed through [your approach]?</li>
+      </ul>
+    </section>
+
+    <!-- ── Projects ── -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3 class="card-title">Project Title One</h3>
+          <p class="card-meta">with Collaborator Name · 2025–present</p>
+          <p class="card-body">
+            A short description of what this project does, the problem it solves,
+            and the techniques or tools involved.
+          </p>
+          <div class="card-links">
+            <a href="#">Paper</a>
+            <a href="#">Code</a>
+            <a href="#">Demo</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">Project Title Two</h3>
+          <p class="card-meta">with Collaborator Name · 2024</p>
+          <p class="card-body">
+            A short description of what this project does, the problem it solves,
+            and the techniques or tools involved.
+          </p>
+          <div class="card-links">
+            <a href="#">Paper</a>
+            <a href="#">Code</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">Project Title Three</h3>
+          <p class="card-meta">Personal project · 2024</p>
+          <p class="card-body">
+            A short description of what this project does, the problem it solves,
+            and the techniques or tools involved.
+          </p>
+          <div class="card-links">
+            <a href="#">GitHub</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Publications ── -->
+    <section id="publications" class="section">
+      <h2>Publications</h2>
+
+      <div class="pub">
+        <p class="pub-title">
+          <a href="#">Paper Title: A Longer Subtitle That Describes the Work</a>
+        </p>
+        <p class="pub-authors">
+          <strong>Your Name</strong>, Co-Author One, Co-Author Two, Advisor Name
+        </p>
+        <p class="pub-venue">
+          <em>Conference / Journal Name (CONF 2026)</em>
+        </p>
+        <div class="pub-links">
+          <a href="#">PDF</a>
+          <a href="#">arXiv</a>
+          <a href="#">Code</a>
+          <a href="#">Slides</a>
+        </div>
+      </div>
+
+      <div class="pub">
+        <p class="pub-title">
+          <a href="#">Another Paper Title: With Its Subtitle</a>
+        </p>
+        <p class="pub-authors">
+          Co-Author One, <strong>Your Name</strong>, Advisor Name
+        </p>
+        <p class="pub-venue">
+          <em>Workshop on Something Relevant (WORKSHOP 2025)</em>
+        </p>
+        <div class="pub-links">
+          <a href="#">PDF</a>
+          <a href="#">arXiv</a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <p>
+      &copy; 2026 Your Name &mdash;
+      <a href="mailto:you@university.edu">you@university.edu</a>
+    </p>
+    <p class="footer-note">Last updated April 2026.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

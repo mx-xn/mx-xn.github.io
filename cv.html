@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TODO: one-line description of your site for search engines">
+  <title>TODO: Your Name</title>
+  <link rel="icon" href="assets/img/avatar.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="cv">
+  <main class="main">
+    <div class="container layout">
+      <aside id="sidebar" class="sidebar"></aside>
+      <div class="content">
+        <div class="content-title">
+          <h1>CV</h1>
+          <p class="subtitle"><span class="todo">TODO: last updated (month, year).</span></p>
+        </div>
+
+        <div class="content-body">
+          <!-- TODO: put your CV at assets/cv.pdf (or change the paths below). -->
+          <div class="btn-row pdf-toolbar">
+            <button class="btn" id="cv-fullscreen"><i class="fa-solid fa-expand"></i> Full Screen</button>
+            <a class="btn" href="assets/cv.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open in New Tab</a>
+            <span class="spacer"></span>
+            <a class="btn btn-primary" href="assets/cv.pdf" download><i class="fa-solid fa-download"></i> Download</a>
+          </div>
+          <object class="pdf-embed" id="cv-embed" data="assets/cv.pdf" type="application/pdf">
+            <div class="pdf-fallback">
+              <p><span class="todo">TODO: add your CV as <code>assets/cv.pdf</code></span> — it will be embedded here.</p>
+            </div>
+          </object>
+        </div>
+
+        <script>
+          document.getElementById("cv-fullscreen").addEventListener("click", function () {
+            const el = document.getElementById("cv-embed");
+            (el.requestFullscreen || el.webkitRequestFullscreen).call(el);
+          });
+        </script>
+      </div>
+    </div>
+  </main>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

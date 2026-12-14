@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TODO: one-line description of your site for search engines">
+  <title>TODO: Your Name</title>
+  <link rel="icon" href="assets/img/avatar.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="publications">
+  <main class="main">
+    <div class="container layout">
+      <aside id="sidebar" class="sidebar"></aside>
+      <div class="content">
+        <div class="content-title">
+          <h1>Publications</h1>
+          <p class="subtitle">See also my <a href="https://scholar.google.com/citations?user=BCOrf-8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> profile.</p>
+        </div>
+
+        <div class="content-body">
+          <label class="search-field">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="text" id="pub-search" placeholder="Search publications" aria-label="Search publications">
+          </label>
+
+          <!-- To add a publication, copy an <article class="entry"> block (newest first).
+               Your name is wrapped in <strong>. -->
+          <div id="pub-list">
+            <article class="entry">
+              <div>
+                <span class="tag">Under Review</span>
+                <h2 class="entry-title">Reading Between the Lines: Finding Hidden Lemmas in Formal Proofs</h2>
+                <p><strong>Yutong Xin</strong>, Sara Ansari, Eric Hayden Campbell, Işıl Dillig</p>
+                <p class="entry-meta">Under submission, 2026</p>
+              </div>
+            </article>
+
+            <article class="entry">
+              <div>
+                <span class="tag">COLM 2026</span>
+                <h2 class="entry-title">VeriSoftBench: Repository-Scale Formal Verification Benchmarks for Lean</h2>
+                <p><strong>Yutong Xin</strong><sup>*</sup>, Qiaochu Chen<sup>*</sup>, Greg Durrett, Işıl Dillig</p>
+                <p class="entry-meta">Conference on Language Modeling (COLM 2026), 2026</p>
+                <p class="entry-meta"><sup>*</sup> Equal contribution</p>
+                <div class="btn-row">
+                  <a class="btn" href="https://arxiv.org/pdf/2602.18307" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+                  <a class="btn" href="https://github.com/utopia-group/VeriSoftBench" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+                  <a class="btn" href="https://arxiv.org/abs/2602.18307" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> arXiv</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="entry">
+              <div>
+                <span class="tag">OOPSLA 2025</span>
+                <h2 class="entry-title">Automated Discovery of Tactic Libraries for Interactive Theorem Proving</h2>
+                <p><strong>Yutong Xin</strong>, Jimmy Xin, Gabriel Poesia, Noah D. Goodman, Qiaochu Chen, Işıl Dillig</p>
+                <p class="entry-meta">Proceedings of the ACM on Programming Languages 9 (OOPSLA2), 1974–2001, 2025</p>
+                <div class="btn-row">
+                  <a class="btn" href="https://www.cs.utexas.edu/~isil/tacminer.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+                  <a class="btn" href="https://doi.org/10.5281/zenodo.15761151" target="_blank" rel="noopener"><i class="fa-solid fa-box-archive"></i> Artifact</a>
+                  <a class="btn" href="https://doi.org/10.1145/3763121" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> DOI</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="entry">
+              <div>
+                <span class="tag">FMCAD 2025</span>
+                <h2 class="entry-title">A Formal Y86 Simulator with CHERI Features</h2>
+                <p>Carl Kwan, <strong>Yutong Xin</strong>, William D. Young</p>
+                <p class="entry-meta">Conference on Formal Methods in Computer-Aided Design (FMCAD 2025), 159–168, 2025</p>
+                <div class="btn-row">
+                  <a class="btn" href="https://repositum.tuwien.at/bitstream/20.500.12708/219552/1/Kwan%20Carl%20-%202025%20-%20A%20Formal%20Y86%20Simulator%20with%20CHERI%20Features.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> PDF</a>
+                  <a class="btn" href="https://doi.org/10.5281/zenodo.16931006" target="_blank" rel="noopener"><i class="fa-solid fa-box-archive"></i> Artifact</a>
+                  <a class="btn" href="https://doi.org/10.34727/2025/isbn.978-3-85448-084-6_22" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> DOI</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="entry">
+              <div>
+                <span class="tag">ACL2 Workshop 2023</span>
+                <h2 class="entry-title">CHERI Concentrate in ACL2</h2>
+                <p>Carl Kwan, <strong>Yutong Xin</strong>, William D. Young</p>
+                <p class="entry-meta">18th International Workshop on the ACL2 Theorem Prover and Its Applications, EPTCS 393, 6–10, 2023</p>
+                <p class="entry-meta"><i class="fa-solid fa-trophy" style="color: var(--gold)"></i> Best Student Paper Award</p>
+                <div class="btn-row">
+                  <a class="btn" href="https://arxiv.org/html/2311.08373" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Proceedings</a>
+                  <a class="btn" href="https://doi.org/10.4204/EPTCS.393.2" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> DOI</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="entry">
+              <div>
+                <span class="tag">Journal</span>
+                <h2 class="entry-title">Block Symmetries in Graph Coloring Reconfiguration Systems</h2>
+                <p>Prateek Bhakta, Sara Krehbiel, Rachel Morris, Heather M. Russell, Aalok Sathe, Wesley Su, <strong>Maxine Xin</strong></p>
+                <p class="entry-meta">Advances in Applied Mathematics 149, 102556, 2023</p>
+                <div class="btn-row">
+                  <a class="btn" href="https://doi.org/10.1016/j.aam.2023.102556" target="_blank" rel="noopener"><i class="fa-solid fa-link"></i> DOI</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="no-results" id="pub-empty">No publications match your search.</p>
+        </div>
+
+        <script>
+          document.getElementById("pub-search").addEventListener("input", function () {
+            const q = this.value.trim().toLowerCase();
+            let shown = 0;
+            document.querySelectorAll("#pub-list .entry").forEach(function (el) {
+              const hit = el.textContent.toLowerCase().includes(q);
+              el.style.display = hit ? "" : "none";
+              if (hit) shown++;
+            });
+            document.getElementById("pub-empty").style.display = shown ? "none" : "block";
+          });
+        </script>
+      </div>
+    </div>
+  </main>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
